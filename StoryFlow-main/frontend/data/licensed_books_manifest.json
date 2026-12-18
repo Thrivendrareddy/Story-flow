@@ -1,0 +1,137 @@
+[
+  {
+    "id": "12-rules-for-life",
+    "filename": "12-Rules-for-Life.pdf",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "theme": "responsibility",
+    "difficulty_level": "B2-C1",
+    "start_page": 14
+  },
+  {
+    "id": "deep-work",
+    "filename": "DOC-20250820-WA0005..pdf",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "theme": "leadership",
+    "difficulty_level": "B2-C1",
+    "start_page": 12
+  },
+  {
+    "id": "essentialism",
+    "filename": "greg-mckeown-essentialism-the-disciplined-pursuit.pdf",
+    "title": "Essentialism",
+    "author": "Greg McKeown",
+    "theme": "real_world_wisdom",
+    "difficulty_level": "B2-C1",
+    "start_page": 10
+  },
+  {
+    "id": "make-time",
+    "filename": "PDFORALL.COM-Make-Time-How-to-Focus.pdf",
+    "title": "Make Time",
+    "author": "Jake Knapp and John Zeratsky",
+    "theme": "personal_growth",
+    "difficulty_level": "B2-C1",
+    "start_page": 10
+  },
+  {
+    "id": "u-n-me-its-complicated",
+    "filename": "_OceanofPDF.com_U_n_Me____its_Complicated_-_Aditya_R_Nighhot.pdf",
+    "title": "U n Me It's Complicated",
+    "author": "Aditya R. Nighhot",
+    "theme": "communication",
+    "difficulty_level": "B2-C1",
+    "start_page": 6
+  },
+  {
+    "id": "the-happiness-equation",
+    "filename": "16-05-2021-050739The-Happiness -Equation_copy.pdf",
+    "title": "The Happiness Equation",
+    "author": "Neil Pasricha",
+    "theme": "kindness",
+    "difficulty_level": "B2-C1",
+    "start_page": 12
+  },
+  {
+    "id": "atomic-habits",
+    "filename": "Atomic habits ( PDFDrive )_copy.pdf",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "theme": "personal_growth",
+    "difficulty_level": "B2-C1",
+    "start_page": 12
+  },
+  {
+    "id": "cant-hurt-me",
+    "filename": "Can’t Hurt Me_ Master Your Mind and Defy the Odds.pdf",
+    "title": "Can't Hurt Me",
+    "author": "David Goggins",
+    "theme": "overcoming_difficulty",
+    "difficulty_level": "B2-C1",
+    "start_page": 8
+  },
+  {
+    "id": "dopamine-nation",
+    "filename": "Dopamine-Nation_copy.pdf",
+    "title": "Dopamine Nation",
+    "author": "Anna Lembke",
+    "theme": "emotional_intelligence",
+    "difficulty_level": "B2-C1",
+    "start_page": 10
+  },
+  {
+    "id": "mastery",
+    "filename": "Mastery by Robert Greene - PDF Room.pdf",
+    "title": "Mastery",
+    "author": "Robert Greene",
+    "theme": "leadership",
+    "difficulty_level": "B2-C1",
+    "start_page": 8
+  },
+  {
+    "id": "strong-calm-confident-you",
+    "filename": "strong-calm-confident-you-how-to-stop-the-endless-cycle-of-pleasing-perfecting-and-performing-9781736610510.pdf",
+    "title": "Strong Calm Confident You",
+    "author": "Kelsey Buckholtz",
+    "theme": "respect",
+    "difficulty_level": "B2-C1",
+    "start_page": 8
+  },
+  {
+    "id": "the-art-of-being-alone",
+    "filename": "the-art-of-being-alone-solitude-is-my-home-loneliness-was-my-cage.pdf",
+    "title": "The Art of Being Alone",
+    "author": "Renuka Gavrani",
+    "theme": "emotional_intelligence",
+    "difficulty_level": "B2-C1",
+    "start_page": 6
+  },
+  {
+    "id": "the-art-of-letting-go",
+    "filename": "the-art-of-letting-go-stop-overthinking-stop-negative-spirals-and-find-emotional-freedom-the-path-to-calm-book-13 (1).pdf",
+    "title": "The Art of Letting Go",
+    "author": "Damon Zahariades",
+    "theme": "emotional_intelligence",
+    "difficulty_level": "B2-C1",
+    "start_page": 8
+  },
+  {
+    "id": "the-subtle-art",
+    "filename": "the-subtle-art-of-not-giving-a-fck-a-counterintuitive-approach-to-living-a-good-life-0062457713-9780062457714.pdf",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "theme": "real_world_wisdom",
+    "difficulty_level": "B2-C1",
+    "start_page": 7
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "filename": "thinking-fast-and-slow-1st-ed-978-0-3742-7563-1-0374275637.pdf",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "theme": "critical_thinking",
+    "difficulty_level": "B2-C1",
+    "start_page": 10
+  }
+]

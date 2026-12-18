@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "SF StoryFlow Cinematic English Lab" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: SF
+          - generic [ref=e8]:
+            - generic [ref=e9]: StoryFlow
+            - generic [ref=e10]: Cinematic English Lab
+        - generic [ref=e116]:
+          - group "Color theme" [ref=e117]:
+            - button "Switch to light mode" [pressed] [ref=e118] [cursor=pointer]:
+              - img [ref=e119]
+              - generic [ref=e121]: Light
+            - button "Switch to dark mode" [ref=e122] [cursor=pointer]:
+              - img [ref=e123]
+              - generic [ref=e125]: Dark
+          - link "Get Started" [ref=e126] [cursor=pointer]:
+            - /url: /auth
+      - navigation "Primary navigation" [ref=e11]:
+        - link "Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e36]:
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: Daily English Reflection
+          - generic [ref=e41]:
+            - heading "StoryFlow Original life lessons, cinematic pacing, and a calmer way to grow your English every day." [level=1] [ref=e42]:
+              - text: StoryFlow
+              - generic [ref=e43]: Original life lessons, cinematic pacing, and a calmer way to grow your English every day.
+            - paragraph [ref=e44]: Read short paragraphs that rise like ending credits. The experience is designed to improve reading rhythm, emotional intelligence, and communication maturity without overwhelming the learner.
+          - generic [ref=e45]:
+            - link "Start Learning" [ref=e46] [cursor=pointer]:
+              - /url: /auth?tab=register
+            - link "Create Account" [ref=e47] [cursor=pointer]:
+              - /url: /auth?tab=register
+          - generic [ref=e48]:
+            - article [ref=e49]:
+              - paragraph [ref=e50]: Reading mode
+              - paragraph [ref=e51]: Slow cinematic scroll
+            - article [ref=e52]:
+              - paragraph [ref=e53]: Language level
+              - paragraph [ref=e54]: A2-B1 friendly
+            - article [ref=e55]:
+              - paragraph [ref=e56]: Daily rhythm
+              - paragraph [ref=e57]: One focused theme
+        - generic [ref=e58]:
+          - complementary [ref=e59]:
+            - paragraph [ref=e60]: How the experience feels
+            - heading "Reading with the emotional pacing of a final scene" [level=2] [ref=e61]
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - generic [ref=e65]: "01"
+                - generic [ref=e66]:
+                  - paragraph [ref=e67]: Open one calm session
+                  - paragraph [ref=e68]: Each day begins with a single emotional theme instead of a noisy mix of lessons.
+              - generic [ref=e69]:
+                - generic [ref=e70]: "02"
+                - generic [ref=e71]:
+                  - paragraph [ref=e72]: Read like movie credits
+                  - paragraph [ref=e73]: The upward motion helps rhythm, pace control, and natural focus while reading.
+              - generic [ref=e74]:
+                - generic [ref=e75]: "03"
+                - generic [ref=e76]:
+                  - paragraph [ref=e77]: Carry the lesson into life
+                  - paragraph [ref=e78]: Every paragraph is short, original, and written to improve both English and maturity.
+          - complementary [ref=e79]:
+            - paragraph [ref=e80]: Built for consistency
+            - generic [ref=e81]:
+              - generic [ref=e82]: Daily streaks
+              - generic [ref=e83]: Progress graphs
+              - generic [ref=e84]: Vocabulary clicks
+              - generic [ref=e85]: AI topic generation
+            - paragraph [ref=e86]: "The platform is intentionally calm: one topic at a time, readable sentence lengths, and original reflections written to feel encouraging instead of academic."
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - paragraph [ref=e89]: Why it feels production-ready
+          - generic [ref=e90]:
+            - article [ref=e91]:
+              - heading "Daily habit system" [level=3] [ref=e92]
+              - paragraph [ref=e93]: Streaks, progress charts, and reminders turn reading into a repeatable learning ritual.
+            - article [ref=e94]:
+              - heading "Emotionally clear lessons" [level=3] [ref=e95]
+              - paragraph [ref=e96]: Original reflections teach respect, courage, loyalty, and thoughtful communication.
+            - article [ref=e97]:
+              - heading "AI with fallback safety" [level=3] [ref=e98]
+              - paragraph [ref=e99]: The app can generate fresh sessions, but still works beautifully with curated content if AI is unavailable.
+        - complementary [ref=e100]:
+          - paragraph [ref=e101]: Learner promise
+          - heading "Stronger English through calm repetition, not pressure." [level=2] [ref=e102]
+          - paragraph [ref=e103]: "StoryFlow is designed to feel like a finished product the moment someone opens it: clear CTA hierarchy, graceful mobile behavior, one-topic reading sessions, and a visual language that supports focus instead of distracting from it."
+          - paragraph [ref=e105]: “Good reading products do not just deliver text. They shape mood, pace, and memory.”
+  - contentinfo [ref=e106]:
+    - generic [ref=e108]:
+      - link "Privacy Policy" [ref=e109] [cursor=pointer]:
+        - /url: /privacy
+      - link "Terms of Use" [ref=e110] [cursor=pointer]:
+        - /url: /terms
+      - link "Debug Checklist" [ref=e111] [cursor=pointer]:
+        - /url: /debug
+  - generic [ref=e128]:
+    - generic [ref=e129]:
+      - img [ref=e132]
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - paragraph [ref=e137]: Install StoryFlow
+            - paragraph [ref=e138]: Install Steps
+          - button "Dismiss install bar" [ref=e139] [cursor=pointer]: X
+        - paragraph [ref=e140]: Keep StoryFlow close by for faster reading sessions and a cleaner app-style view.
+    - button "Install Steps" [ref=e142] [cursor=pointer]
+  - alert [ref=e115]

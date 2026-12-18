@@ -1,0 +1,52 @@
+@media (max-width: 640px) {
+  main > section.space-y-6.animate-floatIn {
+    gap: 0.85rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:first-child {
+    gap: 0.7rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main > section.space-y-6.animate-floatIn > div:first-child > article {
+    min-height: auto;
+    border-radius: 1.25rem;
+    padding: 0.9rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:first-child > article p:last-child {
+    display: none;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:first-child > article p:nth-child(2) {
+    margin-top: 0.3rem;
+    font-size: 1.7rem;
+    line-height: 1;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:nth-child(2) {
+    gap: 0.85rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:nth-child(3) {
+    gap: 0.65rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > div:nth-child(3) > article {
+    border-radius: 1.1rem;
+    padding: 0.85rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > section.panel-shell {
+    border-radius: 1.45rem;
+    padding: 1rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > section.panel-shell > div:first-child {
+    gap: 0.35rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > section.panel-shell > div:first-child p:last-child {
+    display: none;
+  }
+}

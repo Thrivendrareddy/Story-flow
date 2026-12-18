@@ -1,0 +1,113 @@
+html.reader-focus-mode,
+body.reader-focus-mode {
+  overflow: hidden;
+}
+
+body.reader-focus-mode .site-header-shell,
+body.reader-focus-mode footer,
+body.reader-focus-mode .mobile-bottom-nav,
+body.reader-focus-mode .install-sticky-shell,
+body.reader-focus-mode a[href="#main-content"] {
+  display: none !important;
+}
+
+body.reader-focus-mode #main-content {
+  max-width: 100%;
+  padding: 0.75rem 0.75rem calc(1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.reader-focus-stage {
+  min-height: calc(100dvh - 1.5rem);
+}
+
+.reader-focus-reader {
+  min-height: calc(100dvh - 1.5rem);
+}
+
+@media (min-width: 640px) {
+  body.reader-focus-mode #main-content {
+    padding: 1rem 1rem 1.25rem;
+  }
+
+  .reader-focus-stage,
+  .reader-focus-reader {
+    min-height: calc(100dvh - 2rem);
+  }
+}
+
+@media (max-width: 640px) {
+  main > section.space-y-6.animate-floatIn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(1) {
+    order: 1;
+    border-radius: 1.6rem;
+    padding: 1rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(1) aside {
+    border-radius: 1.2rem;
+    padding: 0.95rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(2) {
+    order: 2;
+    border-radius: 1.35rem;
+    padding: 0.9rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(5) {
+    order: 3;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(3) {
+    order: 4;
+    border-radius: 1.35rem;
+    padding: 0.9rem;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(4) {
+    display: none;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(3) p:last-child {
+    display: none;
+  }
+
+  main > section.space-y-6.animate-floatIn > :nth-child(5) > div:first-child {
+    gap: 0.75rem;
+  }
+
+  main
+    > section.space-y-6.animate-floatIn
+    > :nth-child(5)
+    h2.font-serif.text-2xl.text-skyglass-700.sm\:text-3xl {
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+
+  main
+    > section.space-y-6.animate-floatIn
+    > :nth-child(5)
+    .panel-dark.relative.overflow-hidden.rounded-\[1\.8rem\].p-3.text-white.shadow-\[0_26px_54px_rgba\(30\,54\,70\,0\.22\)\].sm\:rounded-\[2\.2rem\].sm\:p-4 {
+    border-radius: 1.45rem;
+    padding: 0.75rem;
+  }
+
+  main
+    > section.space-y-6.animate-floatIn
+    > :nth-child(5)
+    .animate-credits.space-y-9.px-2.sm\:px-3.pb-20.credits-speed-medium {
+    padding-bottom: 4.75rem;
+  }
+
+  main
+    > section.space-y-6.animate-floatIn
+    > :nth-child(5)
+    .credits-speed-medium {
+    animation-duration: 148s !important;
+  }
+}

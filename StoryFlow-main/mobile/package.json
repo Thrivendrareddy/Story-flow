@@ -1,0 +1,31 @@
+{
+  "name": "storyflow-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native mobile wrapper for StoryFlow using Capacitor",
+  "scripts": {
+    "cap:sync": "cap sync",
+    "cap:add:android": "cap add android",
+    "cap:add:ios": "cap add ios",
+    "cap:open:android": "cap open android",
+    "cap:open:ios": "cap open ios",
+    "build:android": "npm run cap:sync && npm run apk:debug",
+    "build:ios": "npm run cap:sync && npm run cap:open:ios",
+    "apk:debug": "JAVA_HOME=${JAVA_HOME:-/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home} ./android/gradlew assembleDebug",
+    "install:android": "bash scripts/install-android-debug.sh",
+    "prepare:assets": "node scripts/prepare-assets.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/app": "^7.1.1",
+    "@capacitor/browser": "^7.0.2",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3",
+    "@capacitor/splash-screen": "^7.0.2",
+    "@capacitor/status-bar": "^7.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "typescript": "^5.8.2"
+  }
+}
